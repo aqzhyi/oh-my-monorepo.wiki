@@ -1,0 +1,1 @@
+https://www.reddit.com/r/ExperiencedDevs/comments/16t8zp2/unpopular_opinion_sometimes_other_priorities/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
